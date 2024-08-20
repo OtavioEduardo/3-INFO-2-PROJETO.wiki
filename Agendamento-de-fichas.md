@@ -1,0 +1,1 @@
+ A dificuldade em agendar fichas para consultas é um problema que afeta muitos pacientes e profissionais de saúde. Atualmente, o processo de agendamento tem uma demora sig# # nificativa, sendo que é possível agilizar esse processo
