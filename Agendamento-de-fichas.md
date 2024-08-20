@@ -21,7 +21,3 @@ Para enfrentar e resolver o problema de demora no agendamento de consultas, uma 
 3. **Capacitação e Recursos Adequados**: Investir em treinamento para o pessoal administrativo e aumentar os recursos disponíveis para o agendamento. Isso pode incluir a contratação de mais pessoal ou a introdução de tecnologias que melhorem a capacidade de gestão e atendimento.
 
 4. **Gestão Proativa de Cancelamentos e Falta de Comparecimento**: Estabelecer políticas e sistemas para gerenciar cancelamentos e faltas de forma mais eficaz. Isso pode envolver a criação de uma lista de espera dinâmica para preencher rapidamente os horários vagos e incentivar a confirmação prévia dos compromissos.
-
-5. **Análise e Melhoria Contínua**: Monitorar o desempenho do sistema de agendamento e realizar análises periódicas para identificar áreas de melhoria. Utilizar feedback dos pacientes e dos profissionais de saúde para ajustar processos e tecnologias conforme necessário.
-
-A implementação dessas soluções pode levar a uma redução significativa nos tempos de espera para agendamentos de consultas, melhorar a eficiência do sistema de saúde e, consequentemente, proporcionar uma melhor experiência para pacientes e profissionais.
