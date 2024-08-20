@@ -10,6 +10,11 @@ A demora no agendamento de consultas pode ser atribuída a vários fatores. Entr
 
 4. **Processos Administrativos Lentos**: Procedimentos burocráticos lentos e complexos podem atrasar o processamento dos agendamentos e aumentar o tempo de espera.
 
+| Descrição  | Entrada|
+| ------------- | ------------- |
+| Cadastro de Usuário  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 Esses fatores combinados resultam em um sistema de agendamento sobrecarregado e ineficiente, que afeta negativamente tanto os pacientes quanto os profissionais de saúde.
 
 Para enfrentar e resolver o problema de demora no agendamento de consultas, uma abordagem multifacetada é necessária:
